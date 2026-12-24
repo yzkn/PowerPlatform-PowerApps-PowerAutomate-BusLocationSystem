@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_busstop" />
+  <EntityRelationship Name="business_unit_ya_route" />
+  <EntityRelationship Name="business_unit_ya_routestop" />
+  <EntityRelationship Name="FileAttachment_ya_Route_ya_GeoJSON" />
+  <EntityRelationship Name="lk_ya_busstop_createdby" />
+  <EntityRelationship Name="lk_ya_busstop_modifiedby" />
+  <EntityRelationship Name="lk_ya_route_createdby" />
+  <EntityRelationship Name="lk_ya_route_modifiedby" />
+  <EntityRelationship Name="lk_ya_routestop_createdby" />
+  <EntityRelationship Name="lk_ya_routestop_modifiedby" />
+  <EntityRelationship Name="owner_ya_busstop" />
+  <EntityRelationship Name="owner_ya_route" />
+  <EntityRelationship Name="owner_ya_routestop" />
+  <EntityRelationship Name="team_ya_busstop" />
+  <EntityRelationship Name="team_ya_route" />
+  <EntityRelationship Name="team_ya_routestop" />
+  <EntityRelationship Name="user_ya_busstop" />
+  <EntityRelationship Name="user_ya_route" />
+  <EntityRelationship Name="user_ya_routestop" />
+  <EntityRelationship Name="ya_RouteStop_ya_BusStop_ya_BusStop" />
+  <EntityRelationship Name="ya_RouteStop_ya_Route_ya_Route" />
+  <EntityRelationship Name="ya_trip_ya_route_ya_route" />
+  <EntityRelationship Name="ya_stoptime_ya_trip_ya_trip" />
+  <EntityRelationship Name="ya_stoptime_ya_busstop_ya_busstop" />
+  <EntityRelationship Name="ya_vehicleposition_ya_trip_ya_trip" />
+  <EntityRelationship Name="ya_vehicleposition_ya_route_ya_route" />
+</EntityRelationships>

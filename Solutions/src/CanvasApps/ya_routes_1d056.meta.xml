@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>ya_routes_1d056</Name>
+  <AppVersion>2022-04-28T12:09:47Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.22043.14.0</CreatedByClientVersion>
+  <MinClientVersion>3.22043.14.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"1366","primaryDeviceHeight":"768","supportsPortrait":"true","supportsLandscape":"true","primaryFormFactor":"Tablet","publisherVersion":"3.22043.14","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>rgba(25, 224, 227, 1)</BackgroundColor>
+  <DisplayName>Routes</DisplayName>
+  <Description xsi:nil="true"></Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher xsi:nil="true"></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{"a90ec1be-9605-4789-bd99-ce74830637e2":{"id":"/providers/microsoft.powerapps/apis/shared_microsoftspatialservices","displayName":"空間サービス","iconUri":"https://connectoricons-prod.azureedge.net/releases/v1.0.1573/1.0.1573.2770/microsoftspatialservices/icon.png","dataSources":["空間サービス"],"dependencies":[],"dependents":[],"parameterHints":{},"parameterHintsV2":{},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{},"apiTier":"Premium"}}</ConnectionReferences>
+  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified"}},"dataSources":{"Routes":{"entitySetName":"ya_routes","logicalName":"ya_route"},"RouteStops":{"entitySetName":"ya_routestops","logicalName":"ya_routestop"},"BusStops":{"entitySetName":"ya_busstops","logicalName":"ya_busstop"},"Organizations":{"entitySetName":"organizations","logicalName":"organization"},"Trips":{"entitySetName":"ya_trips","logicalName":"ya_trip"},"StopTimes":{"entitySetName":"ya_stoptimes","logicalName":"ya_stoptime"},"VehiclePositions":{"entitySetName":"ya_vehiclepositions","logicalName":"ya_vehicleposition"}}}}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>0</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"logicalname":"ya_route","componenttype":1},{"logicalname":"ya_routestop","componenttype":1},{"logicalname":"ya_busstop","componenttype":1},{"logicalname":"organization","componenttype":1},{"logicalname":"ya_trip","componenttype":1},{"logicalname":"ya_stoptime","componenttype":1},{"logicalname":"ya_vehicleposition","componenttype":1}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/ya_routes_1d056_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/ya_routes_1d056_DocumentUri.msapp</DocumentUri>
+</CanvasApp>

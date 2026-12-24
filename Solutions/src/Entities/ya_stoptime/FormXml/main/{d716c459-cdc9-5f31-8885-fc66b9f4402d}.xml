@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{d716c459-cdc9-5f31-8885-fc66b9f4402d}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{d9d19a6a-4eaf-5fcd-9270-6c120803ca69}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{2063a59c-75c8-53eb-9f8a-e33403ae667c}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{5e545df2-d496-518f-8911-22c114c66767}"><labels><label description="trip_id" languagecode="1041" /></labels><control id="ya_trip" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_trip" /></cell></row>
+<row><cell id="{12baddcd-a62f-5cfc-8655-674a7b5651b1}"><labels><label description="stop_sequence" languagecode="1041" /></labels><control id="ya_stop_sequence" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_stop_sequence" /></cell></row>
+<row><cell id="{426089c9-9a84-54c3-abf5-915b6e23d32f}"><labels><label description="stop_id" languagecode="1041" /></labels><control id="ya_busstop" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_busstop" /></cell></row>
+<row><cell id="{43dc5c17-4fd6-5374-bef4-c6da0c94ebaf}"><labels><label description="arrival_time" languagecode="1041" /></labels><control id="ya_arrival_time" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_arrival_time" /></cell></row>
+<row><cell id="{664d7833-00a6-54d8-93bf-78f4100e9634}"><labels><label description="departure_time" languagecode="1041" /></labels><control id="ya_departure_time" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_departure_time" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

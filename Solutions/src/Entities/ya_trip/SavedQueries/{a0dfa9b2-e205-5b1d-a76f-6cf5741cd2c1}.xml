@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{a0dfa9b2-e205-5b1d-a76f-6cf5741cd2c1}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="ya_trip_id" select="1" icon="1" preview="1"><row name="result" id="ya_tripid">
+      <cell name="ya_trip_id" width="220" /><cell name="ya_route" width="200" /><cell name="ya_direction_id" width="120" /><cell name="ya_trip_headsign" width="160" /><cell name="ya_service_id" width="120" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical"><entity name="ya_trip">
+      <attribute name="ya_tripid" /><attribute name="ya_trip_id" /><attribute name="ya_route" /><attribute name="ya_direction_id" /><attribute name="ya_trip_headsign" /><attribute name="ya_service_id" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /></filter>
+      <order attribute="ya_trip_id" descending="false" />
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="アクティブな Trip" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>
