@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{8ae11151-fd82-56ae-b2b1-ed59f1388981}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{324d934f-f06c-5d4d-8a90-35e085f425be}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{6fa54b82-0d6e-5c9c-8196-61dbbbb2abae}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{feab2825-994c-5bac-b31a-f6c109d1f7ee}"><labels><label description="vehicle_id" languagecode="1041" /></labels><control id="ya_vehicle_id" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_vehicle_id" /></cell></row>
+<row><cell id="{118bab61-bacc-5e83-8252-45c54d9841a3}"><labels><label description="route_id" languagecode="1041" /></labels><control id="ya_route" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_route" /></cell></row>
+<row><cell id="{0976b897-28d3-5178-bbef-0e0cb89b63f3}"><labels><label description="trip_id" languagecode="1041" /></labels><control id="ya_trip" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_trip" /></cell></row>
+<row><cell id="{4a246929-2bce-5c41-90d1-51b1720ee215}"><labels><label description="latitude" languagecode="1041" /></labels><control id="ya_latitude" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_latitude" /></cell></row>
+<row><cell id="{e42b3415-1d4c-5c37-8568-16eadbab0563}"><labels><label description="longitude" languagecode="1041" /></labels><control id="ya_longitude" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_longitude" /></cell></row>
+<row><cell id="{93243081-56b3-56f0-9aeb-8647066e33b7}"><labels><label description="timestamp" languagecode="1041" /></labels><control id="ya_timestamp" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_timestamp" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>
